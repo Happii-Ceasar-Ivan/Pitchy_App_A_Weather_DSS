@@ -72,8 +72,8 @@ flutter:
   uses-material-design: true
 
   assets:
-    # PLACEHOLDER logo until the team supplies the real one (P-14).
-    - assets/images/pitchy_logo_placeholder.png
+    # Final logo (P-14); the SVG is the source of the PNG.
+    - assets/images/pitchy_logo.png
     # Support Pitchy: the Maya / QR Ph code (user, 2026-11-26, P-26).
     - assets/images/maya_qr.jpg
     # Shown on the open-source licences page (lib/core/app_licenses.dart).
