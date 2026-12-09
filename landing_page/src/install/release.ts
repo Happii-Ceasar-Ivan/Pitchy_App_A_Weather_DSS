@@ -36,18 +36,18 @@ export const release: ReleaseInfo = {
   releasesPageUrl: 'https://github.com/Happii-Ceasar-Ivan/Pitchy_App_A_Weather_DSS/releases',
   assets: {
     android: {
-      url: 'https://github.com/Happii-Ceasar-Ivan/Pitchy_App_A_Weather_DSS/releases/download/v1.2.0/pitchy-1.2.0-android.apk',
-      version: '1.2.0',
-      publishedAt: '2026-11-28',
-      sizeBytes: 24955671,
-      sha256: '7f4f7edab8f03f3d99e82380429639568f12ba37a87bd50ccbd21a0f2bc04d4a',
+      url: 'https://github.com/Happii-Ceasar-Ivan/Pitchy_App_A_Weather_DSS/releases/download/v1.2.1/pitchy-1.2.1-android.apk',
+      version: '1.2.1',
+      publishedAt: '2026-12-09',
+      sizeBytes: 24968439,
+      sha256: '612f0b03f6488259af1f5db53d9563b7f47a7ab5365d25eed4af87d911770242',
     },
     windows: {
-      url: 'https://github.com/Happii-Ceasar-Ivan/Pitchy_App_A_Weather_DSS/releases/download/v1.2.0/pitchy-1.2.0-windows-setup.exe',
-      version: '1.2.0',
-      publishedAt: '2026-11-28',
-      sizeBytes: 11762272,
-      sha256: 'e17ccfadb416f59c9c48a066491c252fe83b9bc3e1dcbe27892d8d0286bbe785',
+      url: 'https://github.com/Happii-Ceasar-Ivan/Pitchy_App_A_Weather_DSS/releases/download/v1.2.1/pitchy-1.2.1-windows-setup.exe',
+      version: '1.2.1',
+      publishedAt: '2026-12-09',
+      sizeBytes: 11775121,
+      sha256: 'b042eb4c44e3ae026e0696add11ddc9176be9fdffd5defef3e7518838f9352ce',
     },
   },
 };
