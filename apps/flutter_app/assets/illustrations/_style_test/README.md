@@ -1,3 +1,5 @@
+Chosen: option A
+
 # Pitchy 3D style test
 
 Style lock before the UI redesign. Not the full icon set. Objects: sun, rain_cloud, storm_cloud. Same shapes in both options; only materials differ. Scene: `design/blender/pitchy_style_test.blend` (Blender 5.3).
